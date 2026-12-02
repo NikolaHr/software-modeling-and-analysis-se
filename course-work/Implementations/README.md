@@ -14,25 +14,6 @@
 4. **Data Warehouse** (UML notation, звездна схема): 3 таблици факти и 6 таблици измерения, плюс ETL скрипт.
 5. **Power BI отчет** върху Data Warehouse с визуализации за цени, билдове, ревюта и потребители.
 
-## Структура на папката
-```
-2410321017/
-├── README.md
-├── diagrams/
-│   ├── 01_conceptual_model_chen.drawio
-│   ├── 02_logical_model_crowsfoot.drawio
-│   └── 03_data_warehouse_uml.drawio
-├── sql/
-│   ├── 01_create_tables.sql
-│   ├── 02_programmability.sql
-│   ├── 03_seed_data.sql
-│   ├── 04_create_dwh.sql
-│   └── 05_etl.sql
-└── powerbi/
-    ├── PCPartPicker.pbix
-    └── screenshots/
-```
-
 ## Необходим софтуер
 
 - Microsoft SQL Server Express и SQL Server Management Studio (SSMS)
